@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harry Potter World</title>
+  <link href="https://fonts.googleapis.com/css2?family=Aladin&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* General Styles */
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to bottom, #1a1a1a, #3a1a1a);
+      color: #fff;
+      display:flex;
+     justify-content: center;
+     flex-direction: column;
+     min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+       align-items: center;
+    }
+
+    /* Header */
+    header {
+      background: #2c1a1a;
+      padding: 2rem;
+      text-align: center;
+      border-bottom: 3px solid #f1c40f;
+    }
+
+    header h1 {
+      font-family: 'Aladin', cursive;
+      font-size: 3rem;
+      color: #f1c40f;
+      margin: 0;
+      text-shadow: 2px 2px #000;
+    }
+    header h1:hover {
+      transform: scale(1.1);
+      transition: 0.3s;
+    }
+
+    nav {
+      background: #3a1a1a;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem 0;
+      border-bottom: 2px solid #e74c3c;
+       display: flex;
+      justify-content: space-evenly;
+    }
+
+    nav a {
+      font-weight: bold;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #e74c3c;
+      transform: scale(1.1);
+    }
+
+    /* Main content */
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 2rem;
+      gap: 2rem;
+    }
+
+    section {
+      background: rgba(0, 0, 0, 0.7);
+      border-radius: 15px;
+      padding: 1.5rem;
+      max-width: 300px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(241, 196, 15, 0.7);
+      transition: transform 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-10px);
+    }
+
+    section img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+
+    section h2 {
+      color: #f1c40f;
+      margin-bottom: 0.5rem;
+      text-shadow: 1px 1px #000;
+    }
+
+    section p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #2c1a1a;
+      padding: 1rem;
+      border-top: 3px solid #f1c40f;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    .gryffindor { border-top: 5px solid #7f0909; }
+    .hufflepuff { border-top: 5px solid #ecb939; }
+    .ravenclaw { border-top: 5px solid #000a90; }
+    .slytherin { border-top: 5px solid #1a472a; }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Harry Potter World</h1>
+  </header>
+
+  <nav>
+    <a href="#gryffindor">Gryffindor</a>
+    <a href="#hufflepuff">Hufflepuff</a>
+    <a href="#ravenclaw">Ravenclaw</a>
+    <a href="#slytherin">Slytherin</a>
+  </nav>
+
+  <main>
+    <section id="gryffindor" class="gryffindor">
+      <img src="griffindor.jpeg" alt="Gryffindor House">
+      <h2>Gryffindor</h2>
+      <p>Brave and daring. Gryffindor students are known for courage, determination, and chivalry.</p>
+    </section>
+
+    <section id="hufflepuff" class="hufflepuff">
+      <img src="hufflepuff.jpeg" alt="Hufflepuff House">
+      <h2>Hufflepuff</h2>
+      <p>Loyal and hardworking. Hufflepuff students value patience, dedication, and fairness.</p>
+    </section>
+
+    <section id="ravenclaw" class="ravenclaw">
+      <img src="ravenclaw.jpeg" alt="Ravenclaw House">
+      <h2>Ravenclaw</h2>
+      <p>Intelligent and wise. Ravenclaw students prioritize learning, wit, and wisdom.</p>
+    </section>
+
+    <section id="slytherin" class="slytherin">
+      <img src="slytherin.jpeg" alt="Slytherin House">
+      <h2>Slytherin</h2>
+      <p>Ambitious and cunning. Slytherin students are strategic, resourceful, and determined to succeed.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Harry Potter Fan Page. All magic rights reserved.</p>
+  </footer>
+
+</body>
+</html>
